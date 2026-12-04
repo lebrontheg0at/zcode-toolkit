@@ -1,0 +1,1 @@
+@asar-patch/patch-daemon.ps1
